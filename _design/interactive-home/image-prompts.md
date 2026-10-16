@@ -36,3 +36,15 @@ Composition: one elegant landscape concept board with two separate clear panels 
 Palette: ivory #FFF4DE, mint #A9DFC5, strawberry #F2B6C8, sky #ABD4EE, butter #F4D982, lavender #C7B8E7, navy #303B59 accents. Soft matte surfaces, simple meshes, baked-looking ambient shadows, clear silhouettes. It should look achievable as a lightweight browser 3D scene, not a photorealistic room.
 Keep all full characters and furniture inside panels. Do not add other people. No HUD, no website browser chrome, no callout lines, no paragraphs or title text, no logos, no watermark. Only small CN and EN labels on the two paper sheets. This is a concept illustration, not a screenshot of a built product.
 ```
+
+## 经典主页头像（2026-10-15）
+
+- 来源：`concepts/avatar-v1.png` 左侧主角色。
+- 方式：内置 imagegen 提取头像；输出再缩放并编码为 540×660 JPEG（60,621 字节）。该提取结果不是原图逐像素无损裁切。
+- 网页素材：`assets/images/avatar-concept.jpg`；中英文经典页共用同一张图片。
+- 检查：两种语言均成功解码图片；已检查桌面 180×220 与手机 60×60 框内的帽子、面部裁切。
+- 实际提示词：
+
+```text
+Exact crop/extraction of the supplied image for a website profile photo, not a redesign. The source is a 1536x1024 character concept sheet. Extract ONLY the large main character on the far left, framing her full navy baseball cap, original face, side-parted dark hair, ears, upper shoulders and light-blue shirt collar; the raised waving hand can remain at the lower-left edge if within the crop. Use the original pixels/appearance as closely as possible: preserve the exact original eye size and expression, face identity, cap mint triangle, warm cream background, original lighting, rendering style and colors. No other panels, characters, swatches, panel borders, text or added accessories. Suggested source rectangle x=0..378, y=40..502; frame the cap and face without cutting their edges. Output a single portrait image in aspect ratio 9:11, ideally 540x660 pixels, suitable for a 180x220 CSS-pixel portrait frame. Do not change the subject or generate a new pose. Leave a little cream background margin above the cap.
+```

@@ -77,7 +77,9 @@
     <aside class="profile-sidebar" id="profile-sidebar">
       <!-- 头像 -->
       <div class="profile-avatar">
-        <img src="{{ '/assets/images/avatar.jpg' | relative_url }}" alt="Avatar"
+        <img src="{{ '/assets/images/avatar-concept.jpg' | relative_url }}"
+             alt="{% if home_lang == 'zh' %}朱祉昕的 Q 版头像{% else %}Chibi portrait of Zhixin Zhu{% endif %}"
+             width="540" height="660" decoding="async"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
         <span class="avatar-placeholder" style="display:none;"></span>
       </div>
