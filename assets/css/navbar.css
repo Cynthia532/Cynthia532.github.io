@@ -28,6 +28,9 @@
 }
 
 .nav-brand {
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.25s ease;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -37,6 +40,15 @@
   color: var(--accent);
   letter-spacing: 2px;
   flex-shrink: 0;
+}
+
+.nav-brand:hover {
+  background: var(--accent-glow);
+}
+
+.nav-brand:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .brand-icon {

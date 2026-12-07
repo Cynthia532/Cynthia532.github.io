@@ -10,7 +10,13 @@
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 {% assign home_lang = page.lang | default: 'en' %}
-<body data-lang="{{ home_lang }}" data-home-en="{{ site.classic_pages.en | relative_url }}" data-home-zh="{{ site.classic_pages.zh | relative_url }}">
+{% assign blog_url = '/blog/' %}
+{% if home_lang == 'zh' %}{% assign blog_url = '/blog/zh/' %}{% endif %}
+{% assign tools_url = '/tools/' %}
+{% if home_lang == 'zh' %}{% assign tools_url = '/tools/zh/' %}{% endif %}
+{% assign language_en = page.language_en | default: site.classic_pages.en %}
+{% assign language_zh = page.language_zh | default: site.classic_pages.zh %}
+<body data-lang="{{ home_lang }}" data-home-en="{{ language_en | relative_url }}" data-home-zh="{{ language_zh | relative_url }}">
 
   <!-- ========== Particle Canvas Background ========== -->
   <canvas id="particle-canvas"></canvas>
@@ -19,24 +25,27 @@
   <nav class="navbar">
     <!-- Left: Brand + Nav Links grouped together -->
     <div class="nav-left">
-      <div class="nav-brand">
-        <span class="brand-icon">⬡</span>
+      <a class="nav-brand" href="{{ '/room/' | relative_url }}?lang={{ home_lang }}" aria-label="{% if home_lang == 'zh' %}进入小书房{% else %}Enter the little study{% endif %}">
+        <span class="brand-icon" aria-hidden="true">⬡</span>
         <span class="brand-text">礽曦</span>
-      </div>
+      </a>
 
       <div class="nav-links">
-        <a href="{{ site.classic_pages[home_lang] | relative_url }}" class="nav-item active" data-page="home">
+        <a href="{{ site.classic_pages[home_lang] | relative_url }}" class="nav-item{% if page.resume_lang %} active{% endif %}" data-page="home">
           <span class="nav-icon">⌂</span>
           <span class="nav-label" data-en="HOME" data-zh="主页">HOME</span>
         </a>
 
-        <!-- === ADD MORE NAV ITEMS HERE === -->
-        <!-- Example: Blog button (uncomment when ready)
-        <a href="/blog/" class="nav-item" data-page="blog">
+        <a href="{{ blog_url | relative_url }}" class="nav-item{% if page.section == 'blog' %} active{% endif %}" data-page="blog">
           <span class="nav-icon">✎</span>
           <span class="nav-label" data-en="BLOG" data-zh="博客">BLOG</span>
         </a>
-        -->
+        <a href="{{ tools_url | relative_url }}" class="nav-item{% if page.section == 'tools' %} active{% endif %}" data-page="tools">
+          <span class="nav-icon">⚒</span>
+          <span class="nav-label" data-en="TOOLS" data-zh="工具">TOOLS</span>
+        </a>
+        <!-- === ADD MORE NAV ITEMS HERE === -->
+
         <!-- ================================ -->
       </div>
     </div>
@@ -57,17 +66,20 @@
 
   <!-- ========== Mobile Nav Drawer (hidden on desktop) ========== -->
   <div class="mobile-nav-drawer" id="mobile-nav-drawer">
-    <a href="{{ site.classic_pages[home_lang] | relative_url }}" class="nav-item active" data-page="home">
+    <a href="{{ site.classic_pages[home_lang] | relative_url }}" class="nav-item{% if page.resume_lang %} active{% endif %}" data-page="home">
       <span class="nav-icon">⌂</span>
       <span class="nav-label" data-en="HOME" data-zh="主页">HOME</span>
     </a>
-    <!-- === ADD MORE MOBILE NAV ITEMS HERE (mirror desktop) === -->
-    <!-- Example:
-    <a href="/blog/" class="nav-item" data-page="blog">
+    <a href="{{ blog_url | relative_url }}" class="nav-item{% if page.section == 'blog' %} active{% endif %}" data-page="blog">
       <span class="nav-icon">✎</span>
       <span class="nav-label" data-en="BLOG" data-zh="博客">BLOG</span>
     </a>
-    -->
+    <a href="{{ tools_url | relative_url }}" class="nav-item{% if page.section == 'tools' %} active{% endif %}" data-page="tools">
+      <span class="nav-icon">⚒</span>
+      <span class="nav-label" data-en="TOOLS" data-zh="工具">TOOLS</span>
+    </a>
+    <!-- === ADD MORE MOBILE NAV ITEMS HERE (mirror desktop) === -->
+
   </div>
 
   <!-- ========== Main Layout ========== -->
@@ -97,11 +109,6 @@
 
       <!-- 链接 -->
       <div class="profile-links">
-        {% if site.data.room_assets.js %}
-        <a href="{{ '/room/' | relative_url }}?lang={{ page.lang | default: 'en' }}" class="profile-link" data-room-link hidden>
-          <span class="profile-link-text" data-en="Enter the little study" data-zh="进入小书房">Enter the little study</span>
-        </a>
-        {% endif %}
         <a href="mailto:cindy.zhu@live.cn" class="profile-link">
           <svg class="profile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg>
           <span class="profile-link-text">cindy.zhu@live.cn</span>
@@ -147,6 +154,5 @@
   <script src="{{ '/assets/js/particles.js' | relative_url }}"></script>
   <script src="{{ '/assets/js/mobile.js' | relative_url }}"></script>
   <script src="{{ '/assets/script.js' | relative_url }}" defer></script>
-  {% if site.data.room_assets.js %}<script type="module" src="{{ '/assets/js/room-link.js' | relative_url }}"></script>{% endif %}
 </body>
 </html>

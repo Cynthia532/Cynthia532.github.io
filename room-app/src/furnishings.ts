@@ -96,3 +96,23 @@ export function deskChair(parent: THREE.Object3D) {
   box(root, [0.65, 0.16, 0.67], [0, 0.59, 0], colors.mint, 0.075);
   box(root, [0.7, 0.66, 0.18], [0, 0.91, -0.28], 0xf4ead7, 0.09);
 }
+
+// A small cloth-bound workbook, kept separate so more desk tools can be added.
+export function frenchWorkbook(parent: THREE.Object3D) {
+  box(parent, [0.58, 0.035, 0.82], [0, 0, 0], 0x388772, 0.015);
+  box(parent, [0.53, 0.085, 0.76], [0.008, 0.055, 0], 0xfff3d9, 0.012);
+  box(parent, [0.58, 0.035, 0.82], [0, 0.11, 0], 0x388772, 0.015);
+  box(parent, [0.05, 0.14, 0.82], [-0.27, 0.055, 0], 0x286753, 0.012);
+  for (let i = 0; i < 3; i++) box(parent, [0.51, 0.003, 0.003], [0.013, 0.035 + i * 0.022, 0.382], 0xdacdb0, 0);
+  box(parent, [0.065, 0.008, 0.2], [0.15, 0.06, 0.43], 0xd9898b, 0.004);
+  const cover = mesh(parent, new THREE.PlaneGeometry(0.47, 0.7), 0xffffff, [0.015, 0.13, 0]);
+  cover.rotation.x = -Math.PI / 2;
+  cover.material.map = canvasTexture(512, ctx => {
+    ctx.fillStyle = '#388772'; ctx.fillRect(0, 0, 512, 512);
+    ctx.strokeStyle = '#b8dac2'; ctx.lineWidth = 3; ctx.strokeRect(20, 20, 472, 472);
+    ctx.textAlign = 'center'; ctx.fillStyle = '#fff3d9';
+    ctx.font = 'bold 67px Georgia'; ctx.fillText('Bonjour', 256, 185);
+    ctx.font = '24px sans-serif'; ctx.fillText('MON CARNET', 256, 245); ctx.fillText('DE FRANÇAIS', 256, 284);
+    ['#729cbe', '#fff3d9', '#df9593'].forEach((color, i) => { ctx.fillStyle = color; ctx.fillRect(190 + i * 44, 355, 44, 52); });
+  });
+}

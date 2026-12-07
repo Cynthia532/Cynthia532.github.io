@@ -1,5 +1,5 @@
 import { HATS, TOPS, type Lang, type Outfit, type TargetId, type Area } from './domain';
-export type Config = { classic: Record<Lang, string>; pdf: string; blog: string };
+export type Config = { classic: Record<Lang, string>; bonjour: string; pdf: string; blog: string };
 const words = {
   zh: {
     language: 'EN', walk: '移动', or: '或', rotate: '旋转', drag: '左键拖动',
@@ -9,7 +9,7 @@ const words = {
     hats: '帽子', tops: '上衣', reset: '恢复默认', saved: '装扮保存在当前浏览器。',
     unsaved: '装扮已更换；当前浏览器无法保存偏好。', pdf: '下载现有 PDF ↗', full: '打开普通版 ↗',
     cap: '棒球帽', beret: '贝雷帽', bucket: '渔夫帽', none: '不戴帽子', grey: '灰蓝', pink: '草莓粉', yellow: '奶油黄',
-    blogLink: '打开博客页面 ↗'
+    bonjour: 'Bonjour · 法语练习册', fullTool: '全屏打开 ↗', blogLink: '打开博客页面 ↗'
   },
   en: {
     language: '中文', walk: 'Move', or: 'or', rotate: 'Rotate', drag: 'Left-drag',
@@ -19,7 +19,7 @@ const words = {
     hats: 'Hats', tops: 'Tops', reset: 'Restore default', saved: 'Your outfit is saved in this browser.',
     unsaved: 'Outfit changed. This browser cannot save preferences.', pdf: 'Download current PDF ↗', full: 'Open classic page ↗',
     cap: 'Baseball cap', beret: 'Beret', bucket: 'Bucket hat', none: 'No hat', grey: 'Grey & blue', pink: 'Strawberry', yellow: 'Butter',
-    blogLink: 'Open the blog ↗'
+    bonjour: 'Bonjour · French workbook', fullTool: 'Open full page ↗', blogLink: 'Open the blog ↗'
   }
 };
 type Word = keyof typeof words.zh;
@@ -47,6 +47,7 @@ export class RoomUI {
       <dialog id="study-dialog" class="study-dialog" aria-labelledby="dialog-title">
         <header><h2 id="dialog-title"></h2><button id="close-panel"><kbd>Esc</kbd><span data-word="close"></span></button></header>
         <div id="document-body" class="document-body" tabindex="0"></div>
+        <div id="tool-body" hidden></div>
         <footer id="dialog-footer"></footer>
       </dialog>`;
     this.canvas = root.querySelector('canvas')!;
@@ -73,7 +74,7 @@ export class RoomUI {
   setArea(area: Area) {
     this.area = area;
     const actions = this.root.querySelector('#scene-actions')!; actions.replaceChildren();
-    const ids: TargetId[] = area === 'porch' ? ['door', 'bell'] : ['cv-zh', 'cv-en', 'blog', 'papers', 'wardrobe', 'exit'];
+    const ids: TargetId[] = area === 'porch' ? ['door', 'bell'] : ['cv-zh', 'cv-en', 'bonjour', 'blog', 'papers', 'wardrobe', 'exit'];
     for (const id of ids) {
       const button = document.createElement('button'); button.className = 'scene-action'; button.dataset.target = id; button.textContent = this.t(id);
       button.addEventListener('click', () => this.onTarget(id)); actions.append(button);
@@ -104,6 +105,9 @@ export class RoomUI {
     const body = this.root.querySelector<HTMLElement>('#document-body')!;
     const footer = this.root.querySelector<HTMLElement>('#dialog-footer')!;
     body.replaceChildren(); footer.replaceChildren(); body.scrollTop = 0;
+    const toolBody = this.root.querySelector<HTMLElement>('#tool-body')!;
+    body.hidden = id === 'bonjour'; toolBody.hidden = id !== 'bonjour';
+    this.dialog.classList.toggle('tool-dialog', id === 'bonjour');
     this.root.querySelector('#dialog-title')!.textContent = this.t(id);
     this.dialog.dataset.panel = id; this.dialog.classList.toggle('wardrobe-dialog', id === 'wardrobe');
     const link = (text: string, href: string) => {
@@ -114,6 +118,22 @@ export class RoomUI {
       const template = document.getElementById(`resume-${lang}`) as HTMLTemplateElement;
       body.append(template.content.cloneNode(true)); body.lang = lang;
       link(this.t('full'), this.config.classic[lang]); link(this.t('pdf'), this.config.pdf);
+    } else if (id === 'bonjour') {
+      // Keep the frame mounted when closing or reading another panel, preserving an unfinished exercise.
+      if (!toolBody.querySelector('iframe')) {
+        const frame = document.createElement('iframe');
+        frame.title = this.t('bonjour'); frame.src = this.config.bonjour;
+        frame.addEventListener('load', () => {
+          frame.contentDocument?.addEventListener('keydown', event => {
+            if (event.key === 'Escape') { event.preventDefault(); this.onClose(); }
+          });
+        });
+        toolBody.append(frame);
+      }
+      toolBody.querySelector('iframe')!.title = this.t('bonjour');
+      const full = document.createElement('a');
+      full.textContent = this.t('fullTool'); full.href = this.config.bonjour;
+      footer.append(full);
     } else if (id === 'blog' || id === 'papers') {
       const template = document.getElementById(id === 'blog' ? 'blog-items' : 'publication-items') as HTMLTemplateElement;
       if (template.content.querySelector('li')) body.append(template.content.cloneNode(true));

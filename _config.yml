@@ -10,6 +10,8 @@ classic_pages:
   zh: /classic/zh/
 
 exclude:
+  - index_backup.md
+  - index_zh_backup.md
   - room-app
   - scripts
   - _design

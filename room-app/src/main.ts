@@ -6,7 +6,7 @@ import { RoomUI, type Config } from './ui';
 import { direction, move, inReach, parseOutfit, type Area, type Lang, type TargetId } from './domain';
 
 type PanelId = Exclude<TargetId, 'door' | 'bell' | 'exit'>;
-const PANEL_IDS: PanelId[] = ['cv-zh', 'cv-en', 'blog', 'papers', 'wardrobe'];
+const PANEL_IDS: PanelId[] = ['cv-zh', 'cv-en', 'bonjour', 'blog', 'papers', 'wardrobe'];
 const MOVE_KEYS = new Set(['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight']);
 const ROTATE_KEYS = new Set(['KeyQ', 'KeyE']);
 const ease = (t: number) => t * t * (3 - 2 * t);
@@ -167,8 +167,8 @@ export async function mountRoom(root: HTMLElement, config: Config, initialLang: 
     phase = 'explore'; ui.canvas.focus();
   }
   async function liftPaper(id: PanelId, up: boolean) {
-    if (id !== 'cv-en' && id !== 'cv-zh') return;
-    const key = id.slice(3); const paper = world.papers.get(key)!; const home = paperHomes.get(key)!;
+    if (id !== 'cv-en' && id !== 'cv-zh' && id !== 'bonjour') return;
+    const key = id === 'bonjour' ? 'bonjour' : id.slice(3); const paper = world.papers.get(key)!; const home = paperHomes.get(key)!;
     const fromPosition = paper.position.clone(); const fromQuaternion = paper.quaternion.clone(); const fromScale = paper.scale.x;
     const end = up ? camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(4)) : home.position;
     const endQuaternion = up ? camera.quaternion.clone().multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI / 2)) : home.quaternion;
@@ -367,7 +367,7 @@ export async function mountRoom(root: HTMLElement, config: Config, initialLang: 
         avatar.root.rotation.y += delta * Math.min(1, dt * 14);
       }
     }
-    avatar.animate(now / 1000, walking || dressingWalking, phase === 'transition' && (activePanel === 'cv-en' || activePanel === 'cv-zh'), reducedMotion.matches);
+    avatar.animate(now / 1000, walking || dressingWalking, phase === 'transition' && (activePanel === 'cv-en' || activePanel === 'cv-zh' || activePanel === 'bonjour'), reducedMotion.matches);
     if (walking || dressingWalking || phase === 'transition') renderer.shadowMap.needsUpdate = true;
     world.updateCutaway(camera.position, area);
     scene.updateMatrixWorld(true); camera.updateMatrixWorld(true);

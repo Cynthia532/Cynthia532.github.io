@@ -1,22 +1,21 @@
 ---
 layout: default
 title: Blog
+lang: en
+section: blog
+permalink: /blog/
+language_en: /blog/
+language_zh: /blog/zh/
 ---
 
-# 📝 Blog
+# Blog
 
-<div data-lang="en">
-Welcome to my blog!  
-Here I share my learning notes, reflections, and research insights.
-</div>
+Learning notes, reflections, and research insights.
 
-<div data-lang="zh" style="display:none;">
-欢迎来到我的博客！  
-这里记录了我的学习笔记、思考与研究体会。
-</div>
-
----
-
+{% if site.posts.size > 0 %}
 {% for post in site.posts %}
-- [{{ post.title }}]({{ post.url }}) — {{ post.date | date: "%Y-%m-%d" }}
+- [{{ post.title | escape }}]({{ post.url | relative_url }}) — {{ post.date | date: "%Y-%m-%d" }}
 {% endfor %}
+{% else %}
+No posts yet. Check back soon!
+{% endif %}

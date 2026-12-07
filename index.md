@@ -7,14 +7,14 @@ permalink: /classic/en/
 ---
 # Hi, I'm Zhixin Zhu
 
-I'm a Computer Science undergraduate at Sun Yat-sen University with research interests in **Machine Learning Systems (MLSys)**, especially focus on **model inference optimization**.
+I'm a Computer Science undergraduate at Sun Yat-sen University with research interests in **Machine Learning Systems (MLSys)**, with a particular focus on **model inference optimization**.
 Currently a member of the **Supercomputing Team** at Sun Yat-sen University, experienced with **C++**, **Python**, **CUDA**, and **MPI** programming.
 
 ---
 
 ## Education
 
-- **Ph.D. in Computer Science and Technology(Incoming)**, Sun Yat-sen University *(2027 Expected)*
+- **Ph.D. in Computer Science and Technology (Incoming)**, Sun Yat-sen University *(2027 Expected)*
 - **B.S. in Computer Science and Technology**, Sun Yat-sen University *(Aug 2023 – June 2027 Expected)*
   - **GPA: 3.8 / 4.0**
   - Coursework: Artificial Intelligence; Machine Learning; Optimization Theory; Data Structures and Algorithms; Mathematical Analysis I & II
@@ -29,12 +29,6 @@ Currently a member of the **Supercomputing Team** at Sun Yat-sen University, exp
   - Profiled and evaluated the experimental thread-safe, GIL-protected `torch.compile`; aligned environments, upgraded PyTorch, and identified open-source compiler bugs limiting runtime speedup.
   - Diagnosed distributed-training bottlenecks with PyTorch Profiler and designed an adaptive gradient-accumulation mechanism across multiple GPU execution steps to reduce collective-communication overhead.
   - Demonstrated that embedding-layer operations, rather than standalone `all_reduce` operations, dominated communication latency in this workload.
-- **Sponge Lab, HKUST — Research Intern** *(Feb 2026 – Aug 2026)*
-
-  - Accelerated Vision-Language-Action models and embodied-AI control policies through model compression, unstructured pruning, and low-precision quantization.
-  - Ported the proposed token-pruning framework to the World Action Model setup with the autoregressive DreamZero architecture to study its transferability.
-  - Evaluated KIVI-style KV-cache quantization in `cosmos-policy` and established its incompatibility with non-autoregressive control policies, which lack KV-cache structures.
-  - Implemented 2:4 structured sparsity in `Lingbot-Map` to improve Tensor Core compute throughput.
 
 ---
 
@@ -55,17 +49,13 @@ Currently a member of the **Supercomputing Team** at Sun Yat-sen University, exp
   - Identified performance bottlenecks in Top-K / Top-P sampling during LLM inference on Ascend NPUs.
   - Implemented Triton-based fused sampling kernels to reduce kernel launches and memory access overhead.
   - Reduced latency by up to **1.88%** compared with the native Ascend 910 implementation.
-- **Relative Camera Pose Estimation** *(Sep 2025 – Feb 2026)*
-
-  - Designed a minimal solver for relative pose estimation using point correspondences and surface normals.
-  - Evaluated its robustness and efficiency across several benchmarks.
 
 ---
 
 ## Awards
 
 - 🥇 **ISC 2025 Student Cluster Competition — 1st Place Online Winner**
-- 🎓 **2023–2025 Sun Yat-sen University Scholarship**
+- 🎓 **2023–2026 Sun Yat-sen University Scholarship**
 
 ---
 

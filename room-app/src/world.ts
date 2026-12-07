@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { box, sphere, cylinder, group, arch, mesh, label, colors, canvasTexture, batchStatic } from './modeling';
-import { plant, lamp, picture, sofa, readingTable, deskChair } from './furnishings';
+import { plant, lamp, picture, sofa, readingTable, deskChair, frenchWorkbook } from './furnishings';
 import { FurnitureActions } from './furniture-actions';
 import type { TargetId, Area } from './domain';
 export { box, sphere, material, disposeTree } from './modeling';
@@ -119,7 +119,7 @@ export function createWorld(scene: THREE.Scene) {
   box(desk, [2.7, 0.14, 1.35], [0, 1.03, -0.225], colors.wood, 0.065);
   box(desk, [2.45, 0.25, 0.1], [0, 0.82, -0.72], 0xd9af84, 0.03);
   for (const x of [-1.17, 1.17]) for (const z of [-0.72, 0.28]) box(desk, [0.15, 0.97, 0.15], [x, 0.48, z], 0xd9b087, 0.035);
-  for (const [lang, x, tint] of [['zh', -0.65, colors.pink], ['en', 0.65, colors.blue]] as const) {
+  for (const [lang, x, tint] of [['zh', -0.82, colors.pink], ['en', 0.82, colors.blue]] as const) {
     const paper = target(`cv-${lang}`, interior, [x, 1.13, -0.1], [x, 1.15, -0.1]);
     box(paper, [0.87, 0.025, 1.05], [0, 0, 0], tint, 0.025);
     box(paper, [0.81, 0.014, 0.96], [0, 0.022, 0.012], 0xfff8e9, 0.008);
@@ -128,6 +128,9 @@ export function createWorld(scene: THREE.Scene) {
     for (let i = 0; i < 3; i++) box(paper, [0.57 - i * 0.06, 0.003, 0.012], [0, 0.032, 0.11 + i * 0.095], 0xdacfb7, 0);
     papers.set(lang, paper);
   }
+  const workbook = target('bonjour', interior, [0, 1.12, -0.08], [0, 1.25, -0.08]);
+  frenchWorkbook(workbook);
+  papers.set('bonjour', workbook);
   const mug = cylinder(desk, 0.09, 0.078, 0.19, [0.99, 1.21, -0.72], 0xf4efe0); mug.name = 'PencilCup';
   for (let i = 0; i < 3; i++) { const pencil = cylinder(desk, 0.012, 0.012, 0.28, [0.95 + i * 0.035, 1.38, -0.72], i === 0 ? colors.blue : colors.pink, 6); pencil.rotation.z = (i - 1) * 0.15; }
   plant(desk, [-1.02, 1.1, -0.73], 0.23, 'desk-flower', undefined, true);

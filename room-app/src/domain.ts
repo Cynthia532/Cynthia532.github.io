@@ -3,7 +3,7 @@ export type Lang = 'zh' | 'en';
 export type Area = 'porch' | 'room';
 export type Point = { x: number; z: number };
 export type Obstacle = { minX: number; maxX: number; minZ: number; maxZ: number };
-export type TargetId = 'door' | 'bell' | 'exit' | 'cv-zh' | 'cv-en' | 'blog' | 'papers' | 'wardrobe';
+export type TargetId = 'door' | 'bell' | 'exit' | 'cv-zh' | 'cv-en' | 'bonjour' | 'blog' | 'papers' | 'wardrobe';
 export const RADIUS = 0.23;
 export const SPEED = 2.1;
 export const ROOM_BOUNDS: Obstacle = { minX: -3.8, maxX: 3.8, minZ: -3.3, maxZ: 2.8 };
@@ -19,6 +19,7 @@ export const INTERACTION_POINTS: Record<TargetId, Point> = {
   door: { x: 0, z: 3.5 }, bell: { x: 1.4, z: 3.65 },
   exit: { x: 0, z: 2.65 },
   'cv-zh': { x: -0.65, z: 0.85 }, 'cv-en': { x: 0.65, z: 0.85 },
+  bonjour: { x: 0, z: 0.85 },
   blog: { x: -2.55, z: -2 }, papers: { x: 1, z: -2 }, wardrobe: { x: 2.3, z: 0.15 }
 };
 export const HATS = ['cap', 'beret', 'bucket', 'none'] as const;

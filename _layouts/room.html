@@ -84,6 +84,7 @@
   <script id="room-config" type="application/json">
     {
       "classic": {"en": {{ site.classic_pages.en | relative_url | jsonify }}, "zh": {{ site.classic_pages.zh | relative_url | jsonify }}},
+      "bonjour": {{ '/bonjour/index.html' | relative_url | jsonify }},
       "homeEntry": {{ page.home_entry | default: false | jsonify }}, "room": {{ '/room/' | relative_url | jsonify }},
       "pdf": {{ '/CV.pdf' | relative_url | jsonify }}, "blog": {{ '/blog/' | relative_url | jsonify }},
       "js": {% if site.data.room_assets.js %}{{ site.data.room_assets.js | relative_url | jsonify }}{% else %}null{% endif %},

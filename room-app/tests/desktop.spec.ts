@@ -247,3 +247,38 @@ test('shared house keeps its interior outdoors and reveals the entrance wall on 
   await expect(page.locator('#room-root')).toHaveAttribute('data-area', 'porch');
   await expect(page.locator('#room-root')).toHaveAttribute('data-phase', 'explore');
 });
+
+test('desk workbook opens a live tool, preserves practice and expands to its classic page', async ({ page }, testInfo) => {
+  const errors: string[] = []; page.on('pageerror', error => errors.push(error.message));
+  await boot(page);
+  await expect(page.locator('#room-tools')).toHaveCount(0);
+  await enter(page);
+  await walkTo(page, 0, 1.35);
+  await page.screenshot({ path: testInfo.outputPath('workbook-desk.png') });
+  await clickObject(page, 'bonjour');
+  await expect(page.locator('#study-dialog')).toHaveAttribute('data-panel', 'bonjour');
+  const tool = page.frameLocator('#tool-body iframe');
+  await expect(tool.locator('#home')).toBeVisible();
+  await page.screenshot({ path: testInfo.outputPath('workbook-panel.png') });
+  await tool.locator('#selectAll').click();
+  await tool.locator('#start').click();
+  await expect(tool.locator('#practice')).toBeVisible();
+  await tool.locator('#skip').focus();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#room-root')).toHaveAttribute('data-phase', 'explore');
+  await clickObject(page, 'cv-en');
+  await expect(page.locator('#document-body')).toContainText('Zhixin Zhu');
+  await expect(page.locator('#tool-body')).toBeHidden();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#room-root')).toHaveAttribute('data-phase', 'explore');
+  await clickObject(page, 'bonjour');
+  await expect(tool.locator('#practice')).toBeVisible();
+  await page.goBack();
+  await expect(page.locator('#study-dialog')).not.toBeVisible();
+  await page.goForward();
+  await expect(tool.locator('#practice')).toBeVisible();
+  await page.locator('#dialog-footer a').click();
+  await expect(page).toHaveURL(/\/bonjour\/index\.html$/);
+  await expect(page.locator('#home')).toBeVisible();
+  expect(errors).toEqual([]);
+});

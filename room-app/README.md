@@ -57,6 +57,12 @@ gem "github-pages", group: :jekyll_plugins
 
 用户主页默认不需要 `baseurl`。如果部署在仓库子路径，构建时使用 `node scripts/build-site.mjs --baseurl /repository-name`；预览时设置 `STUDY_BASEURL=/repository-name`，从对应路径访问。不要直接双击 HTML 文件。
 
+## Tools 工具页
+
+经典主页的桌面和移动端导航提供工具入口，随当前语言进入 /tools/ 或 /tools/zh/。小书房书桌中央摆放绿色 Bonjour 法语练习册，走近点击后抬起并在弹窗中直接练习；关闭再打开或切换简历后，保留当前未完成练习。弹窗底部的全屏打开入口跳转到独立法语页面。工具页切换语言保留在工具页。第一项 Bonjour 链接到 /bonjour/index.html，所需脚本、样式和词库均保存在站点的 bonjour/ 目录内；更新原始法语项目后需同步这些静态文件。
+
+构建后检查：两种主页 → 工具 → 法语练习，工具页中英文互切，以及法语页默认词库加载。子路径部署时重复检查上述链接。
+
 ## 操作
 
 1. 门廊直接点击门进入。走近并点击门铃，打开当前语言普通主页。

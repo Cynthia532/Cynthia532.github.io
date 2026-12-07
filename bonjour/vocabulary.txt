@@ -1,0 +1,1185 @@
+# Bonjour 词库 · UTF-8 文本
+# 字段以 | 分隔；同一词的不同词形以 / 分隔。# 开头为注释。
+# 修改释义或顺序时保留 ID，避免错词记录失去对应。
+
+[book]
+id|bonjour-a1-new
+title|你好，法语！A1（新版教材）
+source|你好法语A1新版+学生用书.pdf；各课语法部分前蓝框 Vocabulaire
+pdfOffset|4
+
+[units]
+1|Rencontres|相遇
+2|Portraits|画像
+3|Ça se trouve où ?|在哪儿呢？
+4|Au rythme du temps|跟随时间的节奏
+5|La vie de tous les jours|日常生活
+6|Vivre avec les autres|与人相处
+7|Un peu, beaucoup, passionnément…|一点儿，非常，特别……
+8|Tout le monde en parle…|大家都在说这事儿
+9|On verra bien !|走着瞧吧！
+
+[lessons]
+1|1|Bienvenue !|欢迎！|22
+2|1|Qui est-ce ?|这是谁？|26
+3|1|Ça va bien ?|你好吗？|30
+4|1|Correspondants|寻找笔友|34
+5|2|Trouvez l'objet|找出物品|40
+6|2|Portrait-robot|模拟画像|44
+7|2|Shopping|购物|49
+8|2|Le coin des artistes|艺术家之角|54
+9|3|Appartement à louer|待租公寓|60
+10|3|C'est par où ?|从哪儿走？|64
+11|3|Bon voyage !|旅途愉快！|68
+12|3|Marseille|马赛|72
+13|4|Un aller simple|单程车票|80
+14|4|À Londres|在伦敦|84
+15|4|Le dimanche matin|周日的上午|88
+16|4|Une journée avec Laure Manaudou|和洛儿·马纳多共度的一天|92
+17|5|On fait des crêpes ?|咱们做可丽饼吧？|98
+18|5|Il est comment ?|它是什么样的？|102
+19|5|Chère Léa…|亲爱的蕾娅……|106
+20|5|Les fêtes|节日|110
+21|6|C'est interdit !|这里被禁止的！|116
+22|6|Petites annonces|启事|120
+23|6|Qu'est-ce qu'on lui offre ?|我们送她什么呢？|124
+24|6|Le candidat idéal…|理想的应聘者|128
+25|7|Enquête|街头调查|136
+26|7|Quitter Paris|离开巴黎|140
+27|7|Vivement les vacances !|假期快来吧！|144
+28|7|Les Français en vacances|法国人过假期|148
+29|8|Enfant de la ville|城里的孩子|154
+30|8|Fait divers|社会杂闻|158
+31|8|Ma première histoire d'amour|我的初恋故事|162
+32|8|La 2CV|两马力车|166
+33|9|Beau fixe|持续晴天|172
+34|9|Projets d'avenir|未来计划|176
+35|9|Envie de changement|作出改变的意愿|180
+36|9|Le pain, mangez-en !|面包，吃吧！|184
+
+[words]
+# 稳定ID|来源PDF页|课号|法语词形|教材中文释义
+n1-1|27|1|s'appeler|名叫
+n1-2|27|1|bienvenue|欢迎
+n1-3|27|1|bonjour|您好，早上好
+n1-4|27|1|ce|这
+n1-5|27|1|club|〈英〉俱乐部，会，社
+n1-6|27|1|et|和，而，且
+n1-7|27|1|être|是
+n1-8|27|1|étudiant/étudiante|大学生
+n1-9|27|1|femme|女人；妻子
+n1-10|27|1|français/française|法国的
+n1-11|27|1|Français/Française|法国人
+n1-12|27|1|homme|人；男人，男子
+n1-13|27|1|italien/italienne|意大利的
+n1-14|27|1|Italien/Italienne|意大利人
+n1-15|27|1|La Baule|拉波尔（法国西部海滨城市）
+n1-16|27|1|ma|我的（后接单数阴性名词）
+n1-17|27|1|madame/mesdames|夫人
+n1-18|27|1|maman|妈妈（儿语，对母亲的爱称）
+n1-19|27|1|mari|丈夫
+n1-20|27|1|mon|我的（后接单数阳性名词）
+n1-21|27|1|monsieur|先生
+n1-22|27|1|nationalité|国籍
+n1-23|27|1|nom|姓氏
+n1-24|27|1|non|不
+n1-25|27|1|oui|对，是的
+n1-26|27|1|prénom|名字
+n1-27|27|1|qui|谁
+n1-28|27|1|voici|这是，这儿是，这就是
+n2-1|31|2|à|在；向，到；给……
+n2-2|31|2|ah|啊！唉！
+n2-3|31|2|assistant/assistante|助理，助手，副手
+n2-4|31|2|badge|圆形徽章，证章，胸卡
+n2-5|31|2|belge|比利时的
+n2-6|31|2|Belge|比利时人
+n2-7|31|2|café|咖啡；咖啡馆
+n2-8|31|2|carte|卡片
+n2-9|31|2|carte de visite|名片
+n2-10|31|2|chinois/chinoise|中国的
+n2-11|31|2|Chinois/Chinoise|中国人
+n2-12|31|2|cours|课，课程
+n2-13|31|2|dans|在……里；处于……
+n2-14|31|2|dentiste|牙医
+n2-15|31|2|directeur/directrice|经理
+n2-16|31|2|en|在……（指地点）
+n2-17|31|2|espagnol/espagnole|西班牙的
+n2-18|31|2|Espagnol/Espagnole|西班牙人
+n2-19|31|2|français|法语
+n2-20|31|2|France|法国
+n2-21|31|2|Genève|日内瓦（瑞士城市）
+n2-22|31|2|habiter|居住（在）
+n2-23|31|2|s'il vous plaît|请，请您，请问
+n2-24|31|2|Japon|日本
+n2-25|31|2|japonais/japonaise|日本的
+n2-26|31|2|Japonais/Japonaise|日本人
+n2-27|31|2|ou|或，或者，还是（表示选择）
+n2-28|31|2|photographe|摄影师
+n2-29|31|2|professeur|中学教师；大学教授；教员，教练
+n2-30|31|2|rendez-vous|约会，预约
+n2-31|31|2|secrétaire|秘书
+n2-32|31|2|Suisse|瑞士
+n2-33|31|2|sur rendez-vous|（医生接待）预约就诊（的病人）
+n2-34|31|2|sympa|〈俗〉（sympathique的缩写形式）给人好感的，讨人喜欢的
+n2-35|31|2|téléphone|电话；电话机
+n2-36|31|2|thé|（泡好的）茶；茶叶
+n3-1|35|3|adresse|地址，住址
+n3-2|35|3|âge|年龄，年纪
+n3-3|35|3|aller|去，走；处于……的健康状况；运转，进行，进展
+n3-4|35|3|alors|那么，在这种情况下
+n3-5|35|3|ami/amie|朋友
+n3-6|35|3|an|年；岁
+n3-7|35|3|au revoir|再见，再会
+n3-8|35|3|avec|和……一起
+n3-9|35|3|avoir|有，拥有，具有，享有，带有
+n3-10|35|3|bébé|婴儿；孩子，宝宝
+n3-11|35|3|bien|好
+n3-12|35|3|bon/bonne|好的，良好的；恰当的，正确的
+n3-13|35|3|Bonne journée !|祝一天愉快！
+n3-14|35|3|Bonne nuit !|晚安！
+n3-15|35|3|ça|〈俗〉这个，那个
+n3-16|35|3|Canada|加拿大
+n3-17|35|3|comment|如何，怎么，怎样
+n3-18|35|3|e-mail|电子邮件
+n3-19|35|3|fille|女孩，姑娘；女儿
+n3-20|35|3|fils|儿子
+n3-21|35|3|garçon|男孩；小伙子
+n3-22|35|3|hôtel|宾馆，大饭店
+n3-23|35|3|journée|一天，一昼夜；白天，白昼
+n3-24|35|3|maintenant|现在，目前
+n3-25|35|3|merci|谢谢！
+n3-26|35|3|Montréal|蒙特利尔（加拿大城市）
+n3-27|35|3|Notre-Dame|圣母院
+n3-28|35|3|nuit|夜，夜晚，夜间
+n3-29|35|3|numéro|号，号数，号码
+n3-30|35|3|Paris|巴黎（法国首都）
+n3-31|35|3|parler|说话，讲话；交谈；讲（某种语言）
+n3-32|35|3|profession|职业
+n3-33|35|3|quel/quelle|什么样的，哪一类的
+n3-34|35|3|rue|街，街道，马路
+n3-35|35|3|salut|〈俗〉（上前与朋友交谈或离开他们时）你好；再见
+n3-36|35|3|toi|你（用作主语或宾语的同位语，表示加强语气）
+n3-37|35|3|vous|您；你们（用作主语或宾语的同位语，表示加强语气）
+n4-1|38|4|à bientôt|一会儿见，回头见
+n4-2|38|4|aimer|爱，热爱
+n4-3|38|4|aussi|也
+n4-4|38|4|beaucoup|很，非常；很多
+n4-5|38|4|Belgique|比利时
+n4-6|38|4|bientôt|不久，马上
+n4-7|38|4|boulanger/boulangère|面包师，面包商
+n4-8|38|4|Bruxelles|布鲁塞尔（比利时首都）
+n4-9|38|4|Cayenne|卡宴（法属圭亚那的首府）
+n4-10|38|4|chercher|找，寻找，寻觅
+n4-11|38|4|cinéma|电影，电影艺术；电影院
+n4-12|38|4|classique|古典的
+n4-13|38|4|correspondance|通信，通信联系；〈集〉书信，信件
+n4-14|38|4|correspondant/correspondante|通信者，有信件来往者
+n4-15|39|4|Dakar|达喀尔（塞内加尔首都）
+n4-16|39|4|danse|舞蹈
+n4-17|39|4|de|（表示动作的起点、来源、由来）从，自
+n4-18|39|4|espagnol|西班牙语
+n4-19|39|4|Europe|欧洲
+n4-20|39|4|football|足球
+n4-21|39|4|frère|兄弟
+n4-22|39|4|golf|高尔夫球运动
+n4-23|39|4|guyanais/guyanaise|圭亚那的
+n4-24|39|4|Lausanne|洛桑（瑞士城市）
+n4-25|39|4|lecture|阅读
+n4-26|39|4|littérature|文学
+n4-27|39|4|mère|母亲，妈妈
+n4-28|39|4|moi|我（用作主语或宾语的同位语以加强语气）
+n4-29|39|4|monde|世界
+n4-30|39|4|musique|音乐，乐曲
+n4-31|39|4|nature|自然（界），大自然
+n4-32|39|4|père|父亲，爸爸
+n4-33|39|4|photo|摄影；照片
+n4-34|39|4|québécois/québécoise|魁北克的
+n4-35|39|4|Sénégal|塞内加尔
+n4-36|39|4|Sénégalais/Sénégalaise|塞内加尔人
+n4-37|39|4|serveur/serveuse|服务生，服务员
+n4-38|39|4|souvent|经常，常常
+n4-39|39|4|sport|运动，体育运动，运动项目
+n4-40|39|4|sœur|姐妹
+n4-41|39|4|un peu|一点儿，一下，少许，稍微
+n4-42|39|4|volley-ball|排球，排球运动
+n5-1|45|5|à côté/à côté de|在（……的）旁边
+n5-2|45|5|à droite/à droite de|在（……的）右边
+n5-3|45|5|à gauche/à gauche de|在（……的）左边
+n5-4|45|5|affiche|海报，广告
+n5-5|45|5|assiette|盘子
+n5-6|45|5|au-dessous|在下面
+n5-7|45|5|au-dessus|在上面，……以上
+n5-8|45|5|avec|具有，带有
+n5-9|45|5|blouson|夹克衫
+n5-10|45|5|chaise|椅子
+n5-11|45|5|chambre|房间，卧室
+n5-12|45|5|chapeau|帽子
+n5-13|45|5|chat/chatte|猫
+n5-14|45|5|contre|靠，挨
+n5-15|45|5|côté|旁，侧
+n5-16|45|5|cuillère|匙，勺
+n5-17|45|5|de|［表示所属、所有］
+n5-18|45|5|devant|在……前面
+n5-19|45|5|droite|右面，右边，右方
+n5-20|45|5|étagère|（固定在墙上的）格，隔板，架子；多层架子
+n5-21|45|5|fauteuil|扶手椅
+n5-22|45|5|fenêtre|窗，窗子，窗户，玻璃窗
+n5-23|45|5|fleur|花
+n5-24|45|5|gauche|左，左边，左面
+n5-25|45|5|il y a|有……
+n5-26|45|5|là|得啦，好啦，哟；瞧
+n5-27|45|5|lit|床
+n5-28|45|5|livre|书，书本，书籍
+n5-29|45|5|meuble|家具
+n5-30|45|5|mur|墙，壁
+n5-31|45|5|nounours|小熊毛绒玩偶（儿语）
+n5-32|45|5|objet|物，物体；物品，东西
+n5-33|45|5|oh|啊！哦！哟！哎呀！
+n5-34|45|5|ordinateur|电脑
+n5-35|45|5|pièce|房间
+n5-36|45|5|pomme|苹果
+n5-37|45|5|porte|门
+n5-38|45|5|que|什么
+n5-39|45|5|sac|包
+n5-40|45|5|sous|在……下面
+n5-41|45|5|sur|在……上面
+n5-42|45|5|table|桌子
+n5-43|45|5|tapis|地毯
+n5-44|45|5|trouver|找到，发现
+n5-45|45|5|vase|花瓶
+n5-46|45|5|verre|玻璃杯
+n5-47|45|5|voilà|那就是，这就是
+n6-1|49|6|autre|另一个的，别的，另外的
+n6-2|49|6|basket|篮球鞋，运动鞋（一般用复数）
+n6-3|49|6|blanc/blanche|白的，白色的
+n6-4|49|6|bleu/bleue|蓝色的，青的
+n6-5|49|6|blond/blonde|金色的；有金色头发的
+n6-6|49|6|brun/brune|棕色的；有棕色头发的
+n6-7|49|6|chaussure|鞋，靴
+n6-8|49|6|chemise|男式衬衫
+n6-9|49|6|chose|事情，事物
+n6-10|49|6|couleur|色，颜色
+n6-11|49|6|d'accord|同意，赞同
+n6-12|49|6|grand/grande|高大的
+n6-13|49|6|jaune|黄色的
+n6-14|49|6|jean|牛仔裤
+n6-15|49|6|lunettes|眼镜
+n6-16|49|6|manteau/manteaux|大衣，外套
+n6-17|49|6|ne… pas/ne... pas|不；没有
+n6-18|49|6|noir/noire|黑的，黑色的
+n6-19|49|6|pantalon|长裤
+n6-20|49|6|personne|人
+n6-21|49|6|petit/petite|矮小的
+n6-22|49|6|porter|穿戴，佩戴
+n6-23|49|6|portrait-robot|（警方综合搜捕对象的特征所制的）模拟画像
+n6-24|49|6|robe|（女用）长外衣，连衣裙
+n6-25|49|6|rouge|红色的
+n6-26|49|6|tee-shirt|短袖圆领棉汗衫，T恤衫
+n6-27|49|6|vert/verte|青的，绿色的
+n6-28|49|6|vêtement|衣服，服装，衣裳
+n7-1|54|7|bien|许多，很，非常，完全，十分
+n7-2|54|7|bon|［用作感叹词，表示赞成或不满、惊奇、厌恶等］
+n7-3|54|7|boutique|店铺
+n7-4|54|7|cher/chère|高价的，昂贵的
+n7-5|54|7|combien|多少（用于疑问句中）
+n7-6|54|7|coûter|价值（多少钱）；花费，花钱
+n7-7|54|7|et|（表示数量的相加）加，又
+n7-8|54|7|euro|欧元
+n7-9|54|7|faire|〈俗〉价值（价格）为……；尺寸为……；容量为……
+n7-10|54|7|gris/grise|灰色的
+n7-11|54|7|hum|嗯！（表示怀疑、不耐烦或持保留意见）
+n7-12|54|7|joli/jolie|漂亮的，好看的
+n7-13|54|7|pour|对于，适合于（表示对象、用途）
+n7-14|54|7|prix|价格，价钱
+n7-15|54|7|pull|〈俗〉羊毛套衫（pull-over的缩写）
+n7-16|54|7|quantité|量，数量
+n7-17|54|7|shopping|在商店购物
+n7-18|54|7|taille|（成衣的）尺码，号码
+n7-19|54|7|très|很，极，非常
+n7-20|54|7|trouver|感到，觉得，认为，以为
+n7-21|54|7|type|类型，型；种
+n7-22|54|7|vendeur/vendeuse|营业员，售货员
+n8-1|59|8|artiste|艺术家
+n8-2|59|8|coin|角，角落；街角处
+n8-3|59|8|écrivain|作家
+n8-4|59|8|entre|在……之间（与et连用，表示时间或空间）
+n8-5|59|8|film|电影，影片
+n8-6|59|8|môme|〈俗〉小孩，小家伙
+n8-7|59|8|musicien/musicienne|音乐家，作曲家，演奏家
+n8-8|59|8|orange|柑，橘，橙
+n8-9|59|8|peintre|画家，画师
+n8-10|59|8|poème|诗歌
+n8-11|59|8|poète|诗人
+n8-12|59|8|sculpteur/sculptrice|雕刻家，雕塑家
+n8-13|59|8|tableau|画
+n8-14|59|8|tableau|表，表格
+n9-1|65|9|agence|代理处，代办处
+n9-2|65|9|agence immobilière|房产代理公司
+n9-3|65|9|ancien/ancienne|旧的，先前的
+n9-4|65|9|annonce|启事，告示，布告，公告
+n9-5|65|9|appartement|公寓套房
+n9-6|65|9|ascenseur|电梯
+n9-7|65|9|avenue|（城市中通常栽有树木的）大街
+n9-8|65|9|bout|末端，尽头
+n9-9|65|9|bruyant/bruyante|吵闹的
+n9-10|65|9|bureau|办公桌，写字台；办公室
+n9-11|65|9|calme|平静的，安静的
+n9-12|65|9|chez|在……家；在……那里
+n9-13|65|9|clair/claire|明亮的；清晰的，清楚的
+n9-14|65|9|couloir|走廊
+n9-15|65|9|cuisine|厨房；烹调，烹饪法；菜肴
+n9-16|65|9|douche|淋浴；淋浴设备，莲蓬头
+n9-17|65|9|entrée|入口；门厅
+n9-18|65|9|étage|楼层
+n9-19|65|9|face|（物体的）面
+n9-20|65|9|immeuble|房屋，大楼
+n9-21|65|9|immobilier/immobilière|不动产的
+n9-22|65|9|louer|出租；租用
+n9-23|65|9|mètre|米
+n9-24|65|9|mètre carré|平方米
+n9-25|65|9|mois|月，月份
+n9-26|65|9|où|在哪儿，去哪里
+n9-27|65|9|parking|停车场
+n9-28|65|9|petite annonce|（报纸上的）启事（栏），广告（栏）
+n9-29|65|9|placard|壁橱
+n9-30|65|9|plan|平面图
+n9-31|65|9|premier/première|第一的
+n9-32|65|9|récent/récente|最近的，新近的
+n9-33|65|9|responsable|负责人
+n9-34|65|9|rez-de-chaussée|（建筑物的）底层，一楼
+n9-35|65|9|salle|房间，室
+n9-36|65|9|salle de bains|浴室
+n9-37|65|9|salutations|敬意（信末用语）
+n9-38|65|9|sombre|昏暗的，阴暗的
+n9-39|65|9|toilettes|卫生间，厕所
+n9-40|65|9|troisième|第三的
+n10-1|69|10|après|然后
+n10-2|69|10|arriver|到达，抵达
+n10-3|69|10|banque|银行
+n10-4|69|10|bien sûr|当然（语气词）
+n10-5|69|10|bus|公交车
+n10-6|69|10|continuer|继续（做）
+n10-7|69|10|direct/directe|直的；直接的
+n10-8|69|10|droit|笔直地
+n10-9|69|10|ensuite|然后，接下来
+n10-10|69|10|entrer|进入
+n10-11|69|10|jardin|公园，花园
+n10-12|69|10|jusque|直到，直至（与介词连用，可以表示时间和空间限度）
+n10-13|69|10|là|那儿，那里
+n10-14|69|10|ligne|线；运输线路
+n10-15|69|10|loin|远
+n10-16|69|10|métro|地铁
+n10-17|69|10|moto|摩托车
+n10-18|69|10|musée|博物馆
+n10-19|69|10|opéra|歌剧；歌剧院
+n10-20|69|10|par|经过，通过，从（表示地点）
+n10-21|69|10|pardon|原谅，饶恕，宽恕
+n10-22|69|10|passer|经过
+n10-23|69|10|pied|脚，足
+n10-24|69|10|place|广场
+n10-25|69|10|poste|邮局
+n10-26|69|10|prendre|搭乘；选取（道路，路线）；拿
+n10-27|69|10|rollers|轮滑鞋
+n10-28|69|10|tourner|转弯，拐弯
+n10-29|69|10|tout|十分，非常，极其，完全
+n10-30|69|10|travail|工作
+n10-31|69|10|traverser|穿越，穿过
+n10-32|69|10|vélo|自行车
+n10-33|69|10|voiture|汽车，小轿车
+n11-1|73|11|agence de voyages|旅行社
+n11-2|73|11|air|空气
+n11-3|73|11|air conditionné|空调
+n11-4|73|11|bar|酒吧
+n11-5|73|11|bien sûr|当然
+n11-6|73|11|bord|边，边缘；岸边
+n11-7|73|11|carte|地图
+n11-8|73|11|circuit|旅游线路
+n11-9|73|11|conditionné/conditionnée|有条件的，受条件限制的
+n11-10|73|11|conseil|建议
+n11-11|73|11|différence|差异，不同
+n11-12|73|11|est|东，东边，东方
+n11-13|73|11|hélicoptère|直升机
+n11-14|73|11|île|岛
+n11-15|73|11|jour|日子，天
+n11-16|73|11|juste|正好，恰巧
+n11-17|73|11|mer|大海
+n11-18|73|11|nord|北，北边，北方
+n11-19|73|11|on|我们；人，人们，大家，有人，别人，任何人
+n11-20|73|11|ouest|西，西边，西方
+n11-21|73|11|parfait/parfaite|完美的
+n11-22|73|11|partir|出发，离开
+n11-23|73|11|piscine|游泳池
+n11-24|73|11|plage|沙滩
+n11-25|73|11|puis|然后
+n11-26|73|11|réception|接待处
+n11-27|73|11|restaurant|饭店（通俗语中简称为resto）
+n11-28|73|11|sud|南，南边，南方
+n11-29|73|11|télévision|电视（系统）；〈俗〉电视机；电视行业（缩写形式为télé）
+n11-30|73|11|terrasse|露台，晒台，大阳台；（咖啡馆、餐馆设在人行道上的）露天加座
+n11-31|73|11|ville|城市
+n11-32|73|11|visiter|参观，游览
+n11-33|73|11|voyage|旅行；旅程，旅途
+n11-34|73|11|week-end|周末
+n12-1|77|12|aéroport|飞机场
+n12-2|77|12|aquarium|水族馆
+n12-3|77|12|archéologie|考古学
+n12-4|77|12|art|艺术；美术
+n12-5|77|12|autour de|在……四周，在……周围
+n12-6|77|12|avion|飞机
+n12-7|77|12|bateau|船
+n12-8|77|12|billet|票
+n12-9|77|12|bise|吻
+n12-10|77|12|carte|明信片
+n12-11|77|12|carte postale|明信片
+n12-12|77|12|centre|中心；中部
+n12-13|77|12|château|城堡
+n12-14|77|12|contemporain/contemporaine|当代的，同时代的
+n12-15|77|12|destination|目的地
+n12-16|77|12|gratuit/gratuite|免费的
+n12-17|77|12|hôtel|（行政机关）办公大楼，官邸，大厦
+n12-18|77|12|hôtel de ville|市政府大楼
+n12-19|77|12|institut|机构，学院
+n12-20|77|12|intéressant/intéressante|有趣的，有意义的
+n12-21|77|12|kilomètre|千米
+n12-22|77|12|Marseille|马赛（法国南部港口城市，位于罗讷河口省，濒地中海）
+n12-23|77|12|méditerranéen/méditerranéenne|地中海的
+n12-24|77|12|office|事务所，营业所
+n12-25|77|12|palais|宫殿，王宫；高大华丽的建筑物
+n12-26|77|12|port|港口
+n12-27|77|12|postal/postale|邮政的，邮务的
+n12-28|77|12|prison|监狱
+n12-29|77|12|quai|站台；堤岸
+n12-30|77|12|quartier|街区
+n12-31|77|12|SNCF|法国国营铁路公司（=Société nationale des chemins de fer français）
+n12-32|77|12|TGV|高速火车（=Train à grande vitesse）
+n12-33|77|12|tourisme|旅游业
+n12-34|77|12|train|火车
+n12-35|77|12|vieux/vieille|年老的；古老的，旧的
+n12-36|77|12|vitesse|速度
+n13-1|85|13|aller|去程（的火车、飞机）票
+n13-2|85|13|aller-retour|往返票
+n13-3|85|13|après-midi|下午
+n13-4|85|13|classe|等级，级别
+n13-5|85|13|complet/complète|满员的；完全的
+n13-6|85|13|départ|出发
+n13-7|85|13|désolé/désolée|感到遗憾的，感到抱歉的
+n13-8|85|13|deuxième|第二的
+n13-9|85|13|dimanche|周日
+n13-10|85|13|employé/employée|雇员
+n13-11|85|13|gare|车站
+n13-12|85|13|heure|时间；小时
+n13-13|85|13|horaire|时刻表
+n13-14|85|13|jeudi|周四
+n13-15|85|13|lundi|周一
+n13-16|85|13|mardi|周二
+n13-17|85|13|matin|早晨
+n13-18|85|13|mercredi|周三
+n13-19|85|13|pendule|挂钟，座钟；钟摆
+n13-20|85|13|place|地方，位置
+n13-21|85|13|prochain/prochaine|下一个的
+n13-22|85|13|quand|什么时候，何时
+n13-23|85|13|renseignement|有关资料，情况，消息
+n13-24|85|13|samedi|周六
+n13-25|85|13|simple|单一的
+n13-26|85|13|tarif|定价
+n13-27|85|13|vendredi|周五
+n13-28|85|13|voie|道路；车道，轨道
+n14-1|89|14|acteur/actrice|演员
+n14-2|89|14|agenda|日程；记事表
+n14-3|89|14|ben|［回答时表示犹豫的语气词］
+n14-4|89|14|cabinet|事务所
+n14-5|89|14|coiffure|发型
+n14-6|89|14|commencer|开始
+n14-7|89|14|docteur|医生
+n14-8|89|14|donc|嗯，好吧（用来引出被岔开的话题）；因此，所以
+n14-9|89|14|faire|做，从事
+n14-10|89|14|guitare|吉他
+n14-11|89|14|informaticien/informaticienne|计算机工程师
+n14-12|89|14|journal|报纸
+n14-13|89|14|là|这儿，这里
+n14-14|89|14|Londres|伦敦（英国首都）
+n14-15|89|14|mais|可是，但是，然而；［在某些惊叹句或疑问句中，表示惊讶、怀疑、愤慨等情绪］
+n14-16|89|14|passer|度过
+n14-17|89|14|possible|可能的
+n14-18|89|14|quel/quelle|多么，何等
+n14-19|89|14|rentrer|回来，回到；回家
+n14-20|89|14|reste|其余部分，其余的人；剩余部分
+n14-21|89|14|réunion|会议
+n14-22|89|14|semaine|星期，周
+n14-23|89|14|seulement|只，仅仅
+n14-24|89|14|société|公司
+n14-25|89|14|soir|晚上
+n14-26|89|14|surprise|惊喜
+n14-27|89|14|tard|晚
+n14-28|89|14|tôt|早
+n14-29|89|14|tous/toutes|全部的，所有的
+n14-30|89|14|travailler|工作
+n14-31|89|14|vacances|假期
+n14-32|89|14|Vendôme|旺多姆（法国历史名城，位于卢瓦尔-谢尔省）
+n14-33|89|14|vers|将近，接近（指时间）；朝，向……（指具体方向）
+n14-34|89|14|vie|人生；生活，生活方式
+n14-35|89|14|voir|看见；看望
+n15-1|93|15|athlétisme|田径运动
+n15-2|93|15|boîte|盒子；夜总会
+n15-3|93|15|campagne|乡村
+n15-4|93|15|course|跑，奔跑；〈引〉购物（多用复数）
+n15-5|93|15|d'abord|首先
+n15-6|93|15|déjeuner|午饭；吃午饭
+n15-7|93|15|dîner|晚餐；吃晚餐
+n15-8|93|15|dormir|睡觉
+n15-9|93|15|écouter|听
+n15-10|93|15|écrire|写
+n15-11|93|15|en général|一般而言；通常
+n15-12|93|15|enfant|孩子
+n15-13|93|15|faire des courses/faire les courses|购物
+n15-14|93|15|faire le ménage|做清洁，打扫屋子
+n15-15|93|15|foot|〈俗〉足球（football的缩写形式）
+n15-16|93|15|footing|慢跑
+n15-17|93|15|général/générale/généraux|一般的，普通的
+n15-18|93|15|gymnastique|体操
+n15-19|93|15|s'habiller|穿衣服
+n15-20|93|15|jouer|玩；演奏
+n15-21|93|15|se laver|洗漱
+n15-22|93|15|se lever|起床；起身，站起
+n15-23|93|15|lire|读
+n15-24|93|15|marché|市场；集市
+n15-25|93|15|ménage|家务
+n15-26|93|15|natation|游泳
+n15-27|93|15|petit-déjeuner/petit déjeuner|早餐
+n15-28|93|15|prendre|吃，喝，服用
+n15-29|93|15|préparer|使……做好准备（～ qn）；准备……（～ qch.）
+n15-30|93|15|se reposer|休息
+n15-31|93|15|ski|滑雪
+n15-32|93|15|témoignage|见证，证词
+n15-33|93|15|tennis|网球（运动）
+n16-1|97|16|actuel/actuelle|目前的，现实的，当前的
+n16-2|97|16|bravo|〈意〉好！妙！（尤用于向演员等喝彩）
+n16-3|97|16|céréales|谷物食品（指麦片、玉米片等）
+n16-4|97|16|champion/championne|冠军，优胜者，第一名
+n16-5|97|16|se coucher|躺下；上床，睡觉去
+n16-6|97|16|se détendre|放松
+n16-7|97|16|difficile|困难的
+n16-8|97|16|s'endormir|睡着（动词变位同dormir）
+n16-9|97|16|entraînement|训练
+n16-10|97|16|s'entraîner|训练
+n16-11|97|16|éviter|避免
+n16-12|97|16|famille|亲属，家人；家庭
+n16-13|97|16|fruit|水果
+n16-14|97|16|habituel/habituelle|习惯的
+n16-15|97|16|janvier|一月
+n16-16|97|16|jus|果汁
+n16-17|97|16|libre|空闲的
+n16-18|97|16|long/longue|长的
+n16-19|97|16|manger|吃
+n16-20|97|16|match|比赛
+n16-21|97|16|musculation|肌肉锻炼
+n16-22|97|16|nager|游泳（动词变位同manger）
+n16-23|97|16|nouveau/nouvelle|新的
+n16-24|97|16|peu|少，不多；不大，不太
+n16-25|97|16|se promener|散步
+n16-26|97|16|recommencer|重新开始（动词变位同commencer）
+n16-27|97|16|regarder|看
+n16-28|97|16|reprendre|重新从事（动词变位同prendre）
+n16-29|97|16|retourner|返回
+n16-30|97|16|sortir|出去，出门，出来，外出（动词变位同partir）
+n16-31|97|16|stress|压力，紧张
+n16-32|97|16|se terminer|结束
+n16-33|97|16|toilette|梳洗，盥洗；梳妆，打扮
+n16-34|97|16|yaourt|酸奶
+n17-1|103|17|acheter|买（动词变位同lever）
+n17-2|103|17|assez|足够地
+n17-3|103|17|beurre|黄油
+n17-4|103|17|boire|喝
+n17-5|103|17|bouteille|瓶子
+n17-6|103|17|Chandeleur|圣蜡节（天主教节日）
+n17-7|103|17|cidre|苹果酒
+n17-8|103|17|coca|可乐
+n17-9|103|17|confiture|果酱
+n17-10|103|17|crêpe|可丽饼（一种以鸡蛋、面粉为原料的油煎薄饼）
+n17-11|103|17|eau|水
+n17-12|103|17|eau minérale|矿泉水
+n17-13|103|17|farine|面粉
+n17-14|103|17|fromage|奶酪
+n17-15|103|17|gramme|克
+n17-16|103|17|il faut|需要；必须，应该，应当（原形动词为falloir）
+n17-17|103|17|inviter|邀请
+n17-18|103|17|kilo/kilogramme|公斤，千克
+n17-19|103|17|lait|牛奶
+n17-20|103|17|légumes|蔬菜
+n17-21|103|17|liste|单子，清单
+n17-22|103|17|litre|升
+n17-23|103|17|livre|半公斤；磅
+n17-24|103|17|minéral/minérale|矿物质的；含矿物质的
+n17-25|103|17|pain|面包
+n17-26|103|17|poisson|鱼
+n17-27|103|17|pomme de terre|土豆
+n17-28|103|17|repas|餐；进餐
+n17-29|103|17|riz|大米
+n17-30|103|17|salade|凉拌生菜；生菜；沙拉
+n17-31|103|17|sucre|糖
+n17-32|103|17|supermarché|超市
+n17-33|103|17|téléphoner|打电话
+n17-34|103|17|téléphoner à qn|给某人打电话
+n17-35|103|17|tout|全部，一切，整体，全体
+n17-36|103|17|viande|肉
+n17-37|103|17|vin|葡萄酒
+n17-38|103|17|œuf/œufs|鸡蛋
+n18-1|107|18|beau/bel/belle|美丽的，漂亮的；优美的
+n18-2|107|18|cadeau/cadeaux|礼物
+n18-3|107|18|chaud/chaude|热的，暖的，烫的；暖和的，保暖的
+n18-4|107|18|dessert|甜点
+n18-5|107|18|excellent/excellente|特别好的
+n18-6|107|18|hier|昨天
+n18-7|107|18|inspecteur/inspectrice|检察员，视察员
+n18-8|107|18|inspecteur de police|便衣警察
+n18-9|107|18|magasin|商店
+n18-10|107|18|maison|房子；家
+n18-11|107|18|ouais|〈俗〉哦！
+n18-12|107|18|pâtes|面条
+n18-13|107|18|pizza|比萨饼
+n18-14|107|18|prendre un verre|喝一杯
+n18-15|107|18|seul/seule|单独的，独自的；孤单的
+n18-16|107|18|tout/toute|整个的，全部的
+n18-17|107|18|tout|一切，一切事物
+n18-18|107|18|verre|一杯酒
+n18-19|107|18|waouh|哇！（表示惊叹、赞美）
+n19-1|111|19|année|年
+n19-2|111|19|Barcelone|巴塞罗那（西班牙海滨城市）
+n19-3|111|19|bisou|〈俗〉（在脸颊上的）亲吻
+n19-4|111|19|Bordeaux|波尔多（法国西南部城市）
+n19-5|111|19|descendre|下来（动词变位同détendre）
+n19-6|111|19|fois|次
+n19-7|111|19|là-bas|那里，那边
+n19-8|111|19|magnifique|壮丽的；豪华的；极美的，极好的；非凡的
+n19-9|111|19|marcher|走，行走
+n19-10|111|19|minute|分钟
+n19-11|111|19|monter|登上，上升
+n19-12|111|19|parc|公园
+n19-13|111|19|république|共和国
+n19-14|111|19|rester|停留，逗留
+n19-15|111|19|revenir|回来（动词变位同venir）
+n19-16|111|19|soirée|夜晚
+n19-17|111|19|tomber|跌落，落下
+n19-18|111|19|venir|来
+n20-1|115|20|arc|（建筑术语）拱，法圈
+n20-2|115|20|arc de triomphe|凯旋门
+n20-3|115|20|Bonne année !|新年好！
+n20-4|115|20|copain/copine|〈俗〉朋友，伙伴，同伴
+n20-5|115|20|dernier/dernière|最近的，最新的；最后的
+n20-6|115|20|enquête|调查
+n20-7|115|20|exister|存在
+n20-8|115|20|fac|〈俗〉大学（faculté的缩写）
+n20-9|115|20|fête|节日；晚会
+n20-10|115|20|fêter|庆祝，纪念
+n20-11|115|20|feu|火；焰火
+n20-12|115|20|feu d'artifice|焰火
+n20-13|115|20|gâteau|蛋糕
+n20-14|115|20|groupe|合唱队（团），演奏乐团，小乐队
+n20-15|115|20|juillet|七月
+n20-16|115|20|juin|六月
+n20-17|115|20|magazine|杂志
+n20-18|115|20|mariage|结婚
+n20-19|115|20|moment|时刻
+n20-20|115|20|muguet|铃兰
+n20-21|115|20|Noël|圣诞节
+n20-22|115|20|nouvel an|新年
+n20-23|115|20|papa|爸爸
+n20-24|115|20|pâtisserie|糕点店
+n20-25|115|20|petit ami|男朋友
+n20-26|115|20|romantique|浪漫的，罗曼蒂克的
+n20-27|115|20|Saint-Valentin/la Saint-Valentin|情人节
+n20-28|115|20|souvenir|回忆
+n20-29|115|20|triomphe|胜利，凯旋
+n20-30|115|20|Vienne|维也纳（奥地利首都）
+n20-31|115|20|viennois/viennoise|维也纳的
+n21-1|121|21|arrivée|到达
+n21-2|121|21|chien/chienne|狗
+n21-3|121|21|chocolat|巧克力
+n21-4|121|21|classe|班级；教室
+n21-5|121|21|donner|给
+n21-6|121|21|excuser|原谅，宽恕
+n21-7|121|21|fumer|吸烟
+n21-8|121|21|important/importante|重要的
+n21-9|121|21|interdit/interdite|被禁止的
+n21-10|121|21|médecin|医生
+n21-11|121|21|permis/permise|被容许的
+n21-12|121|21|place|（演出场地的）座位
+n21-13|121|21|portable|便携式的，手提式的；手机；笔记本电脑
+n21-14|121|21|pouvoir|能，会；可以
+n21-15|121|21|téléphone portable|手机
+n21-16|121|21|voiture|（火车）车厢
+n22-1|125|22|allemand|德语
+n22-2|125|22|avec|［表示人际相互关系］和，同，跟，与
+n22-3|125|22|client/cliente|顾客，客户
+n22-4|125|22|contacter|联系
+n22-5|125|22|déjà|已经
+n22-6|125|22|dire|说，说出
+n22-7|125|22|dynamique|有活力的
+n22-8|125|22|école|小学
+n22-9|125|22|entretien|面试，会面
+n22-10|125|22|étranger/étrangère|外国的
+n22-11|125|22|expérience|经验；经历
+n22-12|125|22|faible|（瘦）弱的；弱小的；能力差的
+n22-13|125|22|fort/forte|强壮的；精通的，擅长的
+n22-14|125|22|indispensable|不可或缺的
+n22-15|125|22|italien|意大利语
+n22-16|125|22|langue|语言；舌头
+n22-17|125|22|lettre|信；字母
+n22-18|125|22|mot|词语
+n22-19|125|22|Nice|尼斯（法国城市，位于滨海阿尔卑斯省）
+n22-20|125|22|parfois|有时
+n22-21|125|22|point|点；（人的）特点，素质
+n22-22|125|22|point faible|缺点
+n22-23|125|22|point fort|优点
+n22-24|125|22|privé/privée|私人的
+n22-25|125|22|problème|问题
+n22-26|125|22|promenade|散步；散步场所，散步大道
+n22-27|125|22|qualité|品质，质量
+n22-28|125|22|réceptionniste|（旅馆、商店等的）接待员
+n22-29|125|22|réserver|预订，保留，预留
+n22-30|125|22|restauration|餐饮业
+n22-31|125|22|savoir|知道，会
+n22-32|125|22|souriant/souriante|面带微笑的
+n22-33|125|22|vouloir|想要
+n23-1|129|23|anniversaire|生日
+n23-2|129|23|CD|激光唱片；光盘（英文 Compact Disc 的缩写）
+n23-3|129|23|choisir|选择
+n23-4|129|23|collègue|同事
+n23-5|129|23|connaître|了解；认识
+n23-6|129|23|goût|爱好，兴趣；品位
+n23-7|129|23|idée|主意
+n23-8|129|23|invité/invitée|来宾
+n23-9|129|23|laisser|放开，使得
+n23-10|129|23|lieu|地点，地方
+n23-11|129|23|mauvais/mauvaise|坏的，不好的
+n23-12|129|23|offrir|赠送，提供
+n23-13|129|23|original/originale|独到的，新颖的
+n23-14|129|23|peinture|绘画；油画
+n23-15|129|23|plat|菜肴
+n23-16|129|23|pourquoi|为什么
+n23-17|129|23|quelque chose|某个东西，某物（= qch.）
+n23-18|129|23|quitter|离开
+n23-19|129|23|quoi|什么，什么事，什么东西（无性数变化，只用来指物）
+n23-20|129|23|retraite|退休
+n23-21|129|23|sur|（表示相关）关于，对于
+n23-22|129|23|tenir|拿着
+n23-23|129|23|vrai/vraie|真实的，确实的
+n24-1|133|24|attention|注意，专心
+n24-2|133|24|avant|在……之前
+n24-3|133|24|avec|［表示方式］……地
+n24-4|133|24|calme|冷静的，镇静的
+n24-5|133|24|candidat/candidate|应聘者，求职者；候选人
+n24-6|133|24|cheveux|头发
+n24-7|133|24|correctement|正确地；合适地；合乎礼仪地
+n24-8|133|24|court/courte|短的
+n24-9|133|24|entreprise|企业
+n24-10|133|24|exactement|准确地
+n24-11|133|24|faire attention à|注意……，当心……
+n24-12|133|24|familier/familière|通俗的
+n24-13|133|24|idéal/idéale|理想的
+n24-14|133|24|imaginer|想象
+n24-15|133|24|informatique|计算机的
+n24-16|133|24|matériel|设备，器材
+n24-17|133|24|pendant|在……期间
+n24-18|133|24|peut-être|也许
+n24-19|133|24|phrase|句子，词句，语句
+n24-20|133|24|poser|提出（问题）
+n24-21|133|24|présentation|外表，仪表
+n24-22|133|24|question|问题
+n24-23|133|24|raconter|讲述
+n24-24|133|24|rechercher|研究，探索
+n24-25|133|24|répondre/répondre à|回答，答复（动词变位同détendre）
+n24-26|133|24|rester|保持，始终处于（某种姿势、状态）
+n24-27|133|24|réussir|使成功，做成功（动词变位同choisir）
+n24-28|133|24|utiliser|使用
+n24-29|133|24|vendre|销售，卖（动词变位同détendre）
+n24-30|133|24|vie|生平
+n24-31|133|24|œil/yeux|眼睛
+n25-1|141|25|activité|活动
+n25-2|141|25|adorer|热爱，爱慕，宠爱；〈俗〉喜爱
+n25-3|141|25|aujourd'hui|今天
+n25-4|141|25|détester|厌恶，憎恨
+n25-5|141|25|discothèque|迪斯科舞厅
+n25-6|141|25|Internet|因特网
+n25-7|141|25|préféré/préférée|最受人喜爱的
+n25-8|141|25|préférer|更喜欢，偏爱
+n25-9|141|25|questionnaire|调查问卷
+n25-10|141|25|sexe|性别
+n25-11|141|25|théâtre|剧场；戏剧；戏剧艺术
+n26-1|145|26|Albi|阿尔比（法国城镇，位于塔恩省）
+n26-2|145|26|argent|银，白银；钱
+n26-3|145|26|attendre|等待（动词变位同détendre）
+n26-4|145|26|avantage|好处，利处，优点
+n26-5|145|26|avoir raison|有理，正确
+n26-6|145|26|changer/changer de|换，调换（动词变位同manger）
+n26-7|145|26|comment|怎么！［表示惊讶、愤怒、谴责］
+n26-8|145|26|comprendre|理解，懂得（动词变位同prendre）
+n26-9|145|26|contre|反对；不利
+n26-10|145|26|ensemble|一起
+n26-11|145|26|espace|空间；场地，场所
+n26-12|145|26|espace vert|绿地
+n26-13|145|26|fatigué/fatiguée|疲倦的
+n26-14|145|26|gagner|赚取，挣得，赚，挣（钱）；（抽奖中）赢得，获得；（战斗，比赛）赢，战胜
+n26-15|145|26|gens|人，人们
+n26-16|145|26|ici|这里
+n26-17|145|26|s'imaginer|想象；自以为
+n26-18|145|26|inconvénient|弊端，不便之处
+n26-19|145|26|se marier|结婚
+n26-20|145|26|monde|人们
+n26-21|145|26|ouvert/ouverte|打开的；开放的，开门营业的
+n26-22|145|26|parce que|因为
+n26-23|145|26|penser|认为，以为
+n26-24|145|26|pollution|污染
+n26-25|145|26|pour|赞成；有利的方面；肯定的方面
+n26-26|145|26|raison|理智，理性；道理
+n26-27|145|26|tous/toutes|所有的人；所有的事物
+n26-28|145|26|trop|过多地
+n26-29|145|26|vivre|生活
+n26-30|145|26|voyager|旅行（动词变位同manger）
+n27-1|149|27|à l'étranger|去国外；在国外
+n27-2|149|27|s'amuser|玩耍；游乐，自娱
+n27-3|149|27|Arcachon|阿卡雄（法国城市，位于吉伦特省）
+n27-4|149|27|arrêter|停止
+n27-5|149|27|arrêter de faire qch.|停止做某事
+n27-6|149|27|se baigner|游泳；洗澡，沐浴
+n27-7|149|27|bref|总而言之，简而言之
+n27-8|149|27|se calmer|冷静下来，镇定下来
+n27-9|149|27|camping|野营
+n27-10|149|27|Cantal|康塔尔（法国中南部大区省份）
+n27-11|149|27|enfin|最后，终于；总之；（表示更正前面的话）其实，至少，不过
+n27-12|149|27|s'ennuyer|感到厌倦；感到烦恼
+n27-13|149|27|étranger|外国，异国
+n27-14|149|27|faire du camping|露营
+n27-15|149|27|fini/finie|完成的，结束的
+n27-16|149|27|glace|冰；冰淇淋
+n27-17|149|27|habitude|习惯
+n27-18|149|27|pause|暂停，间断，休息
+n27-19|149|27|pause-café|〈俗〉喝咖啡的休息时间
+n27-20|149|27|rêver|做梦
+n27-21|149|27|Sicile|西西里岛（意大利地中海岛屿）
+n27-22|149|27|soleil|太阳，阳光
+n27-23|149|27|super|〈俗〉棒极了，最棒的
+n27-24|149|27|toujours|一直，总是
+n27-25|149|27|vivement|快，赶快（用作感叹词，表示命令或愿望）
+n27-26|149|27|vraiment|真的，的确（用来加强肯定的语气或表示惊奇等）
+n28-1|153|28|août|八月
+n28-2|153|28|chiffre|数字
+n28-3|153|28|couple|一对夫妇；一对情侣
+n28-4|153|28|culturel/culturelle|文化的
+n28-5|153|28|en|在……（状态、处境）；在……时候（多为月份、年份和季节等）；以……（方式、形式）
+n28-6|153|28|location|租赁
+n28-7|153|28|mai|五月
+n28-8|153|28|ministère|内阁；（政府的）部委
+n28-9|153|28|montagne|山
+n28-10|153|28|organisé/organisée|有组织的
+n28-11|153|28|plusieurs|几个，好几个
+n28-12|153|28|point de vue|观点，视角
+n28-13|153|28|pourcentage|百分比，百分率
+n28-14|153|28|pratique|好用的，方便的
+n28-15|153|28|principalement|主要地
+n28-16|153|28|rencontrer|碰见，遇见，结识
+n28-17|153|28|réponse|回答，答复；回信；答案
+n28-18|153|28|résidence|住所，住处，寓所
+n28-19|153|28|résultat|结果
+n28-20|153|28|retrouver|找回；再见到
+n28-21|153|28|secondaire|第二的；次要的
+n28-22|153|28|sondage|抽样调查，民意测验
+n28-23|153|28|sportif/sportive|有关体育的，运动的
+n28-24|153|28|tranquille|安静的
+n29-1|159|29|album|影集，集邮册，纪念册；唱片集
+n29-2|159|29|article|（报刊）文章
+n29-3|159|29|basket|篮球；篮球运动（basket-ball 的缩写形式）
+n29-4|159|29|chanson|歌曲
+n29-5|159|29|chaton|小猫
+n29-6|159|29|comme|作为，以……身份；当做；如同；好像
+n29-7|159|29|corps|身体
+n29-8|159|29|demander|请求，要求
+n29-9|159|29|demander à qn de faire qch.|要求某人做某事
+n29-10|159|29|enfance|童年
+n29-11|159|29|époque|时代；时期
+n29-12|159|29|fan|粉丝，歌迷，影迷
+n29-13|159|29|grand-mère/grands-mères|（外）祖母
+n29-14|159|29|grand-père/grands-pères|（外）祖父
+n29-15|159|29|heureux/heureuse|快乐的
+n29-16|159|29|interview|采访，访谈
+n29-17|159|29|jouet|玩具
+n29-18|159|29|malade|生病的
+n29-19|159|29|parents|父母
+n29-20|159|29|parler|谈，谈论，议论
+n29-21|159|29|parler à qn|对某人说话
+n29-22|159|29|parler de qn/parler de qch.|谈到某人／某事，议论某人／某事
+n29-23|159|29|parler de … à qn|同某人谈……
+n29-24|159|29|particulier/particulière|特殊的；私人的；独特的
+n29-25|159|29|prof|〈俗〉教师；教授（professeur 的缩写形式）
+n29-26|159|29|quand|当……时
+n29-27|159|29|remercier|感谢
+n29-28|159|29|slam|诗喃（音乐）
+n29-29|159|29|sortir|出版，发表（复合过去时中助动词为 avoir）
+n29-30|159|29|sportif/sportive|从事体育运动的，爱好体育运动的
+n29-31|159|29|texte|歌词（与音乐相对）；文本
+n30-1|163|30|accident|事故
+n30-2|163|30|arriver|来临，来到；发生
+n30-3|163|30|au-dessus de|在……的上面，在……之上
+n30-4|163|30|autoroute|高速公路
+n30-5|163|30|blessé/blessée|受伤的；伤者
+n30-6|163|30|camion|卡车
+n30-7|163|30|circonstance|情形，环境
+n30-8|163|30|du jour|当天的，当日的
+n30-9|163|30|en plus|并且，而且
+n30-10|163|30|fait|事情，事件，情况，轶闻
+n30-11|163|30|fait divers|杂闻，社会新闻
+n30-12|163|30|glissant/glissante|滑的
+n30-13|163|30|heurter|碰撞
+n30-14|163|30|journaliste|新闻工作者，新闻记者
+n30-15|163|30|midi|中午，正午
+n30-16|163|30|Nîmes|尼姆（法国城市，位于加尔省）
+n30-17|163|30|nouvelle|新闻，消息
+n30-18|163|30|se passer|发生，经过（主语多为事件）
+n30-19|163|30|pleuvoir|下雨
+n30-20|163|30|radio|无线电广播；无线电广播电台
+n30-21|163|30|reportage|报道
+n30-22|163|30|rouler|（车辆等）行驶
+n30-23|163|30|route|道路，公路，大路
+n30-24|163|30|suivre|跟随
+n30-25|163|30|sur place|就地，原地，现场
+n30-26|163|30|terrible|可怕的，骇人的
+n30-27|163|30|terrifié/terrifiée|吓坏了的
+n30-28|163|30|vite|快速地
+n31-1|167|31|à partir de|从……起（表示时间或空间的起点）
+n31-2|167|31|amour|爱，爱情
+n31-3|167|31|amoureux/amoureuse|恋爱中的；爱情的
+n31-4|167|31|apprendre|学习（动词变位同prendre）
+n31-5|167|31|casting|试镜，角色分配，挑选演员
+n31-6|167|31|été|夏天
+n31-7|167|31|histoire|故事
+n31-8|167|31|Irlande|爱尔兰
+n31-9|167|31|jupe|裙子
+n31-10|167|31|se souvenir|记得，忆及，想起；记住，记着（动词变位同venir）
+n31-11|167|31|voisin/voisine|相邻的，邻近的；邻居；邻座的人
+n32-1|171|32|appeler|称呼……为
+n32-2|171|32|baguette|法国长棍面包，法棍
+n32-3|171|32|camembert|卡芒贝尔奶酪
+n32-4|171|32|célèbre|有名的，著名的
+n32-5|171|32|champagne|香槟酒
+n32-6|171|32|cheval/chevaux|马；［机］马力
+n32-7|171|32|club|〈英〉俱乐部，会，社
+n32-8|171|32|construction|建造，建筑；建筑物
+n32-9|171|32|coq|公鸡，雄鸡
+n32-10|171|32|couture|服装业，时装业
+n32-11|171|32|croissant|羊角面包；月牙
+n32-12|171|32|deux-chevaux|两马力的小汽车
+n32-13|171|32|fabriquer|制造，生产
+n32-14|171|32|finalement|最终，终于
+n32-15|171|32|Finlande|芬兰
+n32-16|171|32|guerre|战争
+n32-17|171|32|haut/haute|高的；高等的
+n32-18|171|32|haute couture|高档时装业
+n32-19|171|32|Hollande|荷兰（非官方称谓，正式国名为les Pays-bas）
+n32-20|171|32|Marianne|玛利亚娜，法国的别称，共和国的象征
+n32-21|171|32|octobre|十月
+n32-22|171|32|parapluie|雨伞
+n32-23|171|32|pays|国家
+n32-24|171|32|présenter|展示；介绍
+n32-25|171|32|roue|轮子
+n32-26|171|32|septembre|九月
+n32-27|171|32|sortir|出产
+n32-28|171|32|symbole|象征，标志，符号
+n32-29|171|32|taxi|出租车
+n32-30|171|32|tour|塔，细高建筑物
+n33-1|177|33|allumer|点亮；〈俗〉打开（暖气、收音机、电视、电脑等）
+n33-2|177|33|beau|（天气）晴
+n33-3|177|33|beau fixe|持续晴天，连续晴天
+n33-4|177|33|Brest|布雷斯特（法国西北部城市，位于布列塔尼半岛西端）
+n33-5|177|33|Bretagne|布列塔尼（法国西部省份，首府为雷恩 Rennes）
+n33-6|177|33|briller|发光，闪耀
+n33-7|177|33|bulletin météo|天气预报
+n33-8|177|33|certain/certaine|肯定的，一定的；确信无疑的
+n33-9|177|33|certainement|肯定地，一定的；确实地，当然
+n33-10|177|33|chance|运气
+n33-11|177|33|croire|相信
+n33-12|177|33|degré|程度，度
+n33-13|177|33|demain|明天
+n33-14|177|33|erreur|错误
+n33-15|177|33|fixe|固定的；长久的，持久的
+n33-16|177|33|s'inquiéter|担心（动词变位同préférer）
+n33-17|177|33|La Rochelle|拉罗谢尔（法国西部城市，滨海夏朗德省省会）
+n33-18|177|33|Lille|里尔（法国城市，北部加来海峡大区首府，北部省省会）
+n33-19|177|33|météo|气象预报（météorologie 的缩写）
+n33-20|177|33|nuage|云
+n33-21|177|33|pluie|雨
+n33-22|177|33|Saint-Étienne|圣艾蒂安（法国中东部城市，卢瓦尔省省会）
+n33-23|177|33|sortir|拿出，取出
+n33-24|177|33|Strasbourg|斯特拉斯堡（法国阿尔萨斯大区下莱茵省首府，欧洲议会所在地）
+n33-25|177|33|sûr/sûre|确信的，肯定的，有把握的
+n33-26|177|33|température|温度
+n33-27|177|33|temps|天气
+n34-1|181|34|allô|喂！（打电话用语）
+n34-2|181|34|appeler|给（某人）打电话
+n34-3|181|34|s'appeler|互相通电话
+n34-4|181|34|avenir|未来
+n34-5|181|34|bac|（法国）中学毕业会考，中学毕业证书和业士学位（baccalauréat 的简称）
+n34-6|181|34|boulot|〈俗〉工作，活儿
+n34-7|181|34|commencer à faire qch.|开始做某事
+n34-8|181|34|Corse|科西嘉（岛）（法国岛屿，位于地中海）
+n34-9|181|34|crêperie|薄饼店，可丽饼店
+n34-10|181|34|embrasser|拥抱；亲吻
+n34-11|181|34|essayer|力争，力图
+n34-12|181|34|essayer de faire qch.|力争做某事
+n34-13|181|34|facile|容易的
+n34-14|181|34|félicitations|祝词，贺词；称赞，赞扬
+n34-15|181|34|longtemps|长时间地
+n34-16|181|34|Maroc|摩洛哥
+n34-17|181|34|océan|海洋
+n34-18|181|34|ouvrir|开，打开；开办，创立（动词变位同offrir）
+n34-19|181|34|projet|计划
+n34-20|181|34|rappeler|再打电话给某人
+n34-21|181|34|se rappeler|再次互通电话
+n34-22|181|34|tout de suite|立即，马上
+n34-23|181|34|voir|细想，思考，考虑
+n35-1|185|35|avec plaisir|乐意地，高兴地（独立使用表示接受对方的提议或邀请）
+n35-2|185|35|avoir envie de qch./avoir envie de faire qch.|想要……，意欲……
+n35-3|185|35|bouche|嘴
+n35-4|185|35|changement|变化
+n35-5|185|35|changer|改变，改动；更换
+n35-6|185|35|cheminée|壁炉；烟囱
+n35-7|185|35|dépense|开销
+n35-8|185|35|envie|欲望，强烈的愿望
+n35-9|185|35|facilement|容易地，轻易地
+n35-10|185|35|faire des travaux|装修，翻修
+n35-11|185|35|installer|安置，放置
+n35-12|185|35|mettre|放置，摆放
+n35-13|185|35|peinture|油漆，涂料
+n35-14|185|35|plaisir|愉快，高兴，快乐
+n35-15|185|35|salon|客厅
+n35-16|185|35|supprimer|除去，除掉
+n35-17|185|35|travaux|工程
+n36-1|188|36|boulangerie|面包店
+n36-2|188|36|commerce|买卖，交易；商业，贸易；商店，店铺
+n36-3|188|36|document|材料，文件
+n36-4|188|36|en moyenne|平均
+n36-5|188|36|fantastique|神奇；幻想的；奇特的
+n36-6|188|36|goût|味道
+n36-7|188|36|même|同样的
+n36-8|188|36|moyenne|中等；平均数，平均值
+n36-9|188|36|nombre|数；数目，数量
+n36-10|188|36|page|页
+n36-11|188|36|probable|很有可能的
+n36-12|188|36|publicité|广告
+
+[legacy]
+# 新教材独立保存学习记录，不将旧教材错词 ID 映射到新课。
+
+[genders]
+# 词条ID|阳性词形（斜杠分隔）|阴性词形（斜杠分隔）
+n1-8|étudiant|étudiante
+n1-10|français|française
+n1-11|Français|Française
+n1-13|italien|italienne
+n1-14|Italien|Italienne
+n2-3|assistant|assistante
+n2-10|chinois|chinoise
+n2-11|Chinois|Chinoise
+n2-15|directeur|directrice
+n2-17|espagnol|espagnole
+n2-18|Espagnol|Espagnole
+n2-25|japonais|japonaise
+n2-26|Japonais|Japonaise
+n3-5|ami|amie
+n3-12|bon|bonne
+n3-33|quel|quelle
+n4-7|boulanger|boulangère
+n4-14|correspondant|correspondante
+n4-23|guyanais|guyanaise
+n4-34|québécois|québécoise
+n4-36|Sénégalais|Sénégalaise
+n4-37|serveur|serveuse
+n5-13|chat|chatte
+n6-3|blanc|blanche
+n6-4|bleu|bleue
+n6-5|blond|blonde
+n6-6|brun|brune
+n6-12|grand|grande
+n6-18|noir|noire
+n6-21|petit|petite
+n6-27|vert|verte
+n7-4|cher|chère
+n7-10|gris|grise
+n7-12|joli|jolie
+n7-22|vendeur|vendeuse
+n8-7|musicien|musicienne
+n8-12|sculpteur|sculptrice
+n9-3|ancien|ancienne
+n9-9|bruyant|bruyante
+n9-13|clair|claire
+n9-21|immobilier|immobilière
+n9-31|premier|première
+n9-32|récent|récente
+n10-7|direct|directe
+n11-9|conditionné|conditionnée
+n11-21|parfait|parfaite
+n12-14|contemporain|contemporaine
+n12-16|gratuit|gratuite
+n12-20|intéressant|intéressante
+n12-23|méditerranéen|méditerranéenne
+n12-27|postal|postale
+n12-35|vieux|vieille
+n13-5|complet|complète
+n13-7|désolé|désolée
+n13-10|employé|employée
+n13-21|prochain|prochaine
+n14-1|acteur|actrice
+n14-11|informaticien|informaticienne
+n14-18|quel|quelle
+n14-29|tous|toutes
+n15-17|général|générale
+n16-1|actuel|actuelle
+n16-4|champion|championne
+n16-14|habituel|habituelle
+n16-18|long|longue
+n16-23|nouveau|nouvelle
+n17-24|minéral|minérale
+n18-1|beau/bel|belle
+n18-3|chaud|chaude
+n18-5|excellent|excellente
+n18-7|inspecteur|inspectrice
+n18-15|seul|seule
+n18-16|tout|toute
+n20-4|copain|copine
+n20-5|dernier|dernière
+n20-31|viennois|viennoise
+n21-2|chien|chienne
+n21-8|important|importante
+n21-9|interdit|interdite
+n21-11|permis|permise
+n22-3|client|cliente
+n22-10|étranger|étrangère
+n22-13|fort|forte
+n22-24|privé|privée
+n22-32|souriant|souriante
+n23-8|invité|invitée
+n23-11|mauvais|mauvaise
+n23-13|original|originale
+n23-23|vrai|vraie
+n24-5|candidat|candidate
+n24-8|court|courte
+n24-12|familier|familière
+n24-13|idéal|idéale
+n25-7|préféré|préférée
+n26-13|fatigué|fatiguée
+n26-21|ouvert|ouverte
+n26-27|tous|toutes
+n27-15|fini|finie
+n28-4|culturel|culturelle
+n28-10|organisé|organisée
+n28-23|sportif|sportive
+n29-15|heureux|heureuse
+n29-24|particulier|particulière
+n29-30|sportif|sportive
+n30-5|blessé|blessée
+n30-12|glissant|glissante
+n30-27|terrifié|terrifiée
+n31-3|amoureux|amoureuse
+n31-11|voisin|voisine
+n32-17|haut|haute
+n33-8|certain|certaine
+n33-25|sûr|sûre
